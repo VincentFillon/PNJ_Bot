@@ -9,6 +9,7 @@ yarn-error.log*
 # production
 build/
 dist/
+data/
 
 # environment variables
 .env
